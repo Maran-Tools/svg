@@ -11,7 +11,7 @@
 
     <name>SVG Interface</name>
     <description>SVG contract as simple interface for concrete SVG implementations.</description>
-    <url>https://github.com/Maran23/svg</url>
+    <url>https://github.com/Maran-Tools/svg</url>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -74,7 +74,6 @@
                 <configuration>
                     <failOnError>true</failOnError>
                     <windowtitle>SVG Interface API</windowtitle>
-                    <docfilessubdirs>true</docfilessubdirs>
                 </configuration>
                 <executions>
                     <execution>
@@ -126,14 +125,14 @@
     <licenses>
         <license>
             <name>MIT License</name>
-            <url>https://github.com/Maran23/svg/blob/master/LICENSE</url>
+            <url>https://github.com/Maran-Tools/svg/blob/master/LICENSE</url>
         </license>
     </licenses>
 
     <scm>
-        <connection>scm:git:github.com/Maran23/svg.git</connection>
-        <developerConnection>scm:git:ssh://github.com/Maran23/svg.git</developerConnection>
-        <url>https://github.com/Maran23/svg</url>
+        <connection>scm:git:https://github.com/Maran-Tools/svg.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/Maran-Tools/svg.git</developerConnection>
+        <url>https://github.com/Maran-Tools/svg</url>
     </scm>
 
 </project>
