@@ -5,7 +5,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-/// Smoke contract tests for {@link SVG}.
+/// Smoke contract tests for [SVG].
 ///
 /// @author Marius Hanl
 class SVGTest {

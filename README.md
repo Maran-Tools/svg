@@ -25,19 +25,33 @@ A minimal interface for SVG path providers in Java.
 <dependency>
     <groupId>tools.maran</groupId>
     <artifactId>svg</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```groovy
-implementation 'tools.maran:svg:1.0.0'
+implementation 'tools.maran:svg:1.0.1'
 ```
 
 ## Example Usage
 
+### Provide SVGs
+
 ```java
+import tools.maran.svg.SVG;
+
+SVG home = () -> "M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z";
+
+String path = home.path();
+```
+
+Or as an enum, to group multiple SVGs:
+
+```java
+import tools.maran.svg.SVG;
+
 public enum MyIcons implements SVG {
     HOME("M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z");
 
@@ -59,7 +73,15 @@ public enum MyIcons implements SVG {
 }
 ```
 
+Overriding `toString()` can be useful for libraries that expect a `String`.
+
 ## Changelog
+
+### Version 1.0.1
+
+- Mark `SVG` as `@FunctionalInterface`
+- Improve documentation
+- Update dependencies
 
 ### Version 1.0.0
 
